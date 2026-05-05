@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Batman + Sticky Nav + Joker</title>
+
+<style>
+body {
+    margin: 0;
+    background: #333;
+    font-family: Arial;
+}
+
+/* 🧭 STICKY SIDE NAV */
+.side-nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 200px;
+    background: #111;
+    padding-top: 50px;
+}
+
+.side-nav a {
+    display: block;
+    color: white;
+    padding: 15px;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.side-nav a:hover {
+    background: #FFD700;
+    color: #000;
+}
+
+/* 🔥 MAIN CONTENT SHIFT (for sidebar space) */
+.main {
+    margin-left: 220px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    padding: 30px;
+}
+
+/* 🦇 BATMAN MASK */
+.batman-logo {
+    position: relative;
+    width: 900px;
+    height: 600px;
+    background: #FFD700;
+
+    -webkit-mask-image: url("./New folder/flying-bat-batman-logo-png-13.png");
+    -webkit-mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+    -webkit-mask-size: contain;
+
+    mask-image: url("./New folder/flying-bat-batman-logo-png-13.png");
+    mask-repeat: no-repeat;
+    mask-position: center;
+    mask-size: contain;
+
+    overflow: hidden;
+}
+
+/* 🖼️ IMAGES */
+.img {
+    position: absolute;
+    width: 220px;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.img1 {
+    left: 80px;
+    top: 120px;
+    z-index: 1;
+}
+
+.img2 {
+    left: 330px;
+    top: 80px;
+    z-index: 3;
+    transform: scale(1.2);
+}
+
+.img3 {
+    right: 80px;
+    top: 120px;
+    z-index: 2;
+}
+
+/* 🃏 JOKER IMAGE */
+.joker-img {
+    width: 900px;
+    max-width: 95%;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🧭 SIDE NAV -->
+<div class="side-nav">
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+</div>
+
+<!-- 🦇 MAIN CONTENT -->
+<div class="main">
+
+    <!-- BATMAN -->
+    <div class="batman-logo">
+        <img src="./New folder/download (4).jpg" class="img img1">
+        <img src="./New folder/images.jpg" class="img img2">
+        <img src="./New folder/download (6).jpg" class="img img3">
+    </div>
+
+    <!-- JOKER -->
+    <img src="./New folder/download (7).jpg" class="joker-img">
+
+</div>
+
+</body>
+</html>
